@@ -1,0 +1,7 @@
+<resources>
+    <color name="brand">#1565C0</color>
+    <color name="status_applied">#1565C0</color>
+    <color name="status_interview">#EF6C00</color>
+    <color name="status_offer">#2E7D32</color>
+    <color name="status_rejected">#C62828</color>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#1565C0</color>
+    <color name="status_applied">#1565C0</color>
+    <color name="status_interview">#EF6C00</color>
+    <color name="status_offer">#2E7D32</color>
+    <color name="status_rejected">#C62828</color>
+    <string name="app_name">UOL Internship Tracker</string>
+    <string name="firebase_database_url" translatable="false">https://uol-internship-tracker-b9549-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">182459039741</string>
+    <string name="google_api_key" translatable="false">AIzaSyARSXmAp3OGWCi3Tj5vt1zx2BKqamF4yhE</string>
+    <string name="google_app_id" translatable="false">1:182459039741:android:ea4c6b40ed2af1f5856394</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyARSXmAp3OGWCi3Tj5vt1zx2BKqamF4yhE</string>
+    <string name="google_storage_bucket" translatable="false">uol-internship-tracker-b9549.firebasestorage.app</string>
+    <string name="project_id" translatable="false">uol-internship-tracker-b9549</string>
+    <style name="Theme.InternshipTracker" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/brand</item>
+    </style>
+</resources>
